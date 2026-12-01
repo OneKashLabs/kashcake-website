@@ -10,7 +10,7 @@ const ORG = {'@type': 'Organization', '@id': 'https://onekash.org/#org', name: '
 const config: Config = {
   title: 'KashCake',
   tagline: 'Never forget a Cake Day',
-  favicon: 'img/favicon.png',
+  favicon: 'img/favicon-192.png',
   future: {v4: true},
   url: 'https://kashcake.onekash.org',
   baseUrl: '/',
@@ -21,6 +21,7 @@ const config: Config = {
   onBrokenLinks: 'throw',
   i18n: {defaultLocale: 'en', locales: ['en']},
   headTags: [
+    {tagName: 'link', attributes: {rel: 'icon', type: 'image/png', sizes: '48x48', href: '/img/favicon.png'}},
     {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: '/img/logo.png'}},
     {tagName: 'meta', attributes: {name: 'theme-color', content: '#faf8f2'}},
     {
