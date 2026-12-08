@@ -39,9 +39,12 @@ The APK signing certificate SHA-256 is E9:60:00:6A:09:F5:9A:A5:1F:F4:EE:E8:C7:D8
 
 Apache License 2.0. The KashCake name, icon, and the Kash character are not covered by it.
 
-## Other OneKash Labs apps
+## Other OneKash Labs projects
 
 - KashCal (https://kashcal.onekash.org): all your calendars in one private Android app.
 - KashPass (https://kashpass.onekash.org): your KeePass vault on Android, with no internet permission.
+- Kashmos (https://kashmos.com): Kash settles small decisions by reading the real night sky; free sky data under CC BY.
+- Kash Sightings (https://kash.onekash.org): every Kash drawing, numbered, dated, and placed in the sky of its day.
 - iCloud Calendar MCP (https://mcp.onekash.org): connect AI to your iCloud Calendar.
-- OneKash Labs (https://onekash.org): the lab behind these apps.
+- devloop (https://devloop.onekash.org): a test-driven development loop for Claude Code and Codex.
+- OneKash Labs (https://onekash.org): the lab behind these projects.

@@ -91,7 +91,7 @@ const config: Config = {
         // The home page is not this link's page, so it never shows as the current one.
         {to: '/#get', label: 'Get KashCake', position: 'left', activeBaseRegex: '^$'},
         {to: '/beta/', label: 'Join the beta', position: 'left'},
-        {href: 'https://github.com/sponsors/one-kash', label: 'Donate', position: 'right'},
+        {href: 'https://github.com/sponsors/one-kash', label: 'Support our work', position: 'right'},
         {href: 'https://github.com/OneKashLabs/KashCake', label: 'Source', position: 'right'},
       ],
     },
@@ -104,13 +104,13 @@ const config: Config = {
             {label: 'Join the beta', to: '/beta/'},
             {label: 'Privacy', href: 'https://github.com/OneKashLabs/KashCake/blob/main/PRIVACY.md'},
             {label: 'Report a problem', href: 'https://github.com/OneKashLabs/KashCake/issues'},
-            {label: 'Donate', href: 'https://github.com/sponsors/one-kash'},
+            {label: 'Support our work', href: 'https://github.com/sponsors/one-kash'},
             {label: 'Source', href: 'https://github.com/OneKashLabs/KashCake'},
           ],
         },
       ],
       copyright:
-        'Built with love in Austin by <a href="https://onekash.org">onekash labs</a>. Free and open source under Apache-2.0.',
+        'Built with love in Austin by <a href="https://onekash.org">OneKash Labs</a>. Free and open source under Apache-2.0.',
     },
   } satisfies Preset.ThemeConfig,
 };
