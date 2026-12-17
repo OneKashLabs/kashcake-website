@@ -9,10 +9,10 @@ const PLAY = 'https://play.google.com/store/apps/details?id=org.onekash.kashcake
 
 export default function Beta(): ReactNode {
   return (
-    <Layout title="Join the beta" description="Get KashCake from Google Play before it goes public: join the tester group, opt in, and install. Testers stay opted in for 14 days.">
+    <Layout title="Join the Google Play beta" description="Get KashCake from Google Play before it goes public: join the tester group, opt in, and install. Testers stay opted in for 14 days.">
       <header className="kc-pagehead">
         <div className="container">
-          <Heading as="h1">Join the beta</Heading>
+          <Heading as="h1">Join the Google Play beta</Heading>
           <p>Get KashCake from Google Play before it goes public. Use the same Google account for each step.</p>
         </div>
       </header>

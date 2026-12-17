@@ -54,7 +54,7 @@ function Hero(): ReactNode {
           <p className="kc-hero__lead">A reminder before every birthday and anniversary in your contacts.</p>
           <div className="kc-hero__cta">
             <Link className="kc-btn kc-btn--pink" to="/beta/">
-              Join the beta
+              Join the Google Play beta
             </Link>
             <Link className="kc-btn kc-btn--line" href={RELEASES}>
               Download the APK
@@ -182,7 +182,7 @@ function Get(): ReactNode {
           <div className="kc-get__item">
             <Heading as="h3">Google Play (beta)</Heading>
             <p>Join the test group, then install from Play.</p>
-            <Link to="/beta/">Join the beta</Link>
+            <Link to="/beta/">Join the Google Play beta</Link>
           </div>
           <div className="kc-get__item">
             <Heading as="h3">GitHub</Heading>
