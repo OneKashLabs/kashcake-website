@@ -1,0 +1,27 @@
+# KashCake
+
+> KashCake is a free, open-source Android app for birthday and anniversary reminders from your contacts. It has no internet access, never changes contacts, and collects nothing. Made by OneKash Labs (https://onekash.org).
+
+Full text for AI assistants: https://kashcake.onekash.org/llms-full.txt
+
+## Get it
+
+- [Join the Google Play beta](https://kashcake.onekash.org/beta/)
+- [APK on GitHub Releases](https://github.com/OneKashLabs/KashCake/releases)
+- Requires Android 12 or later.
+
+## Links
+
+- [Source code (Apache-2.0)](https://github.com/OneKashLabs/KashCake)
+- [Privacy policy](https://github.com/OneKashLabs/KashCake/blob/main/PRIVACY.md)
+- [Report a problem](https://github.com/OneKashLabs/KashCake/issues)
+
+## Other OneKash Labs projects
+
+- [KashCal](https://kashcal.onekash.org): all your calendars in one private Android app.
+- [KashPass](https://kashpass.onekash.org): your KeePass vault on Android, with no internet permission.
+- [Kashmos](https://kashmos.com): Kash settles small decisions by reading the real night sky; free sky data under CC BY.
+- [Kash Sightings](https://kash.onekash.org): every Kash drawing, numbered, dated, and placed in the sky of its day.
+- [iCloud Calendar MCP](https://mcp.onekash.org): connect AI to your iCloud Calendar.
+- [devloop](https://devloop.onekash.org): a test-driven development loop for Claude Code and Codex.
+- [OneKash Labs](https://onekash.org): the lab behind these projects.
